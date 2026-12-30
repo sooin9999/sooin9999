@@ -72,7 +72,7 @@ Wi-Fi 비밀번호, 연락처, URL을 QR 코드로 바꾸는 iOS 앱입니다.
 <br>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-634%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-635%20hrs%2059%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-13-blue?style=flat)
 
@@ -82,7 +82,7 @@ Wi-Fi 비밀번호, 연락처, URL을 QR 코드로 바꾸는 iOS 앱입니다.
 
 > 📦 230.7 kB Used in GitHub's Storage 
  > 
-> 🏆 528 Contributions in the Year 2026
+> 🏆 529 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -94,19 +94,19 @@ Wi-Fi 비밀번호, 연락처, URL을 QR 코드로 바꾸는 iOS 앱입니다.
 
 ```text
 🌞 Morning                516 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.05 % 
-🌆 Daytime                1138 commits        ███████░░░░░░░░░░░░░░░░░░   28.78 % 
-🌃 Evening                1705 commits        ███████████░░░░░░░░░░░░░░   43.12 % 
-🌙 Night                  595 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.05 % 
+🌆 Daytime                1138 commits        ███████░░░░░░░░░░░░░░░░░░   28.77 % 
+🌃 Evening                1706 commits        ███████████░░░░░░░░░░░░░░   43.14 % 
+🌙 Night                  595 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.04 % 
 ```
 📅 **I'm Most Productive on Saturday** 
 
 ```text
 Monday                   446 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.28 % 
-Tuesday                  482 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.19 % 
-Wednesday                574 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
+Tuesday                  483 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.21 % 
+Wednesday                574 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
 Thursday                 573 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
 Friday                   361 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.13 % 
-Saturday                 971 commits         ██████░░░░░░░░░░░░░░░░░░░   24.56 % 
+Saturday                 971 commits         ██████░░░░░░░░░░░░░░░░░░░   24.55 % 
 Sunday                   547 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.83 % 
 ```
 
@@ -117,22 +117,22 @@ Sunday                   547 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Seoul
 
 💬 Programming Languages: 
-Java                     10 hrs 53 mins      ██████████░░░░░░░░░░░░░░░   39.11 % 
-Markdown                 7 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   27.90 % 
-TypeScript               4 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.19 % 
-Swift                    2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.16 % 
-Other                    58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
+Java                     10 hrs 15 mins      ██████████░░░░░░░░░░░░░░░   41.81 % 
+Markdown                 7 hrs 4 mins        ███████░░░░░░░░░░░░░░░░░░   28.86 % 
+TypeScript               3 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
+Swift                    2 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+Other                    28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
 
 🔥 Editors: 
-Claude Code              20 hrs 55 mins      ███████████████████░░░░░░   75.21 % 
-IntelliJ IDEA            6 hrs 54 mins       ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
+Claude Code              18 hrs 19 mins      ███████████████████░░░░░░   74.73 % 
+IntelliJ IDEA            6 hrs 11 mins       ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
 
 🐱‍💻 Projects: 
-odolog                   26 hrs 49 mins      ████████████████████████░   96.38 % 
-YETI-125                 1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+odolog                   23 hrs 30 mins      ████████████████████████░   95.89 % 
+YETI-125                 1 hr                █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 % 
 
 💻 Operating System: 
-Mac                      27 hrs 50 mins      █████████████████████████   100.00 % 
+Mac                      24 hrs 31 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Java** 
@@ -152,7 +152,7 @@ TypeScript               1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/sooin9999/sooin9999/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:16:37 UTC
+ Last Updated on 30/12/2026 04:06:30 UTC
 <!--END_SECTION:waka-->
 
 </details>
