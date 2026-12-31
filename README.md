@@ -7,7 +7,7 @@
 
 Java와 Spring으로 서버를 만들고, 배포한 뒤에도 직접 운영합니다. 라이브러리를 고르기 전에 그 안에서 무슨 일이 일어나는지 먼저 확인하는 편이라, 톰캣이 궁금해서 소켓 통신부터 스레드 풀까지 순수 Java로 만들어 보기도 했습니다.
 
-[이메일](mailto:sooinwithsound@gmail.com) &nbsp;·&nbsp; [Velog](https://velog.io/@alwayswithsound/posts) &nbsp;·&nbsp; [Tistory](https://alwayswithsound.tistory.com/) &nbsp;·&nbsp; [solved.ac](https://solved.ac/alwayswithsound)
+[이메일](mailto:yvescobain99@gmail.com) &nbsp;·&nbsp; [Velog](https://velog.io/@alwayswithsound/posts) &nbsp;·&nbsp; [Tistory](https://alwayswithsound.tistory.com/) &nbsp;·&nbsp; [solved.ac](https://solved.ac/alwayswithsound)
 
 <br>
 
@@ -160,4 +160,4 @@ TypeScript               1 repo              █░░░░░░░░░░�
 <br>
 
 우송대학교 컴퓨터공학 · 인천<br>
-백엔드 포지션과 사이드 프로젝트 협업 모두 열려 있습니다. **[sooinwithsound@gmail.com](mailto:sooinwithsound@gmail.com)**
+백엔드 포지션과 사이드 프로젝트 협업 모두 열려 있습니다. **[yvescobain99@gmail.com](mailto:yvescobain99@gmail.com)**
